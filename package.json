@@ -1,5 +1,5 @@
 {
-  "name": "malachite",
+  "name": "@geode/malachite",
   "version": "1.0.0",
   "description": "flatten + audit anything (geode inference plane)",
   "main": "./dist/index.js",
